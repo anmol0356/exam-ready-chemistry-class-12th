@@ -1,0 +1,1 @@
+# exam-ready-chemistry-class-12th
